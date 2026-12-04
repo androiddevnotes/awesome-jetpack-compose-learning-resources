@@ -177,6 +177,8 @@ Content in languages other than English is tagged according to ISO 639-2 codes.
 - [Testing cheatsheet  |  Jetpack Compose  |  Android Developers](https://developer.android.com/jetpack/compose/testing-cheatsheet)
 ![](https://developer.android.com/images/jetpack/compose/compose-testing-cheatsheet.png)
 
+- [Jetpack Compose Side Effects Explained](https://techstackgame.com/jetpack-compose-side-effects-explained/) - A practical breakdown of LaunchedEffect, DisposableEffect, and SideEffect, with clear guidance on when to use each.
+
 ## Slides
 
 ### Note: Find more Slides at https://cse.google.com/cse?cx=010150859881542981030%3Ahqhxyxpwtc4&ie=UTF-8&q=jetpack+compose&sa=Search
